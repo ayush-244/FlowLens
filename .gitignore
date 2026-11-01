@@ -1,0 +1,47 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Raw datasets
+datasets/**/*.csv
+datasets/**/*.arff
+
+# Generated processed datasets
+datasets/**/*.npz
+
+# Python and testing caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Temporary files and logs
+*.log
+*.tmp
+
+# Generated training traces (retain final metrics, reports and checkpoints)
+evaluation_results/**/training_history.csv
+evaluation_results/**/validation_selection.csv
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Local environment files
+*.swp
+*.swo
